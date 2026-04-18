@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Miss You 🥰</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #000;
+    }
+
+    .bg {
+      position: fixed;
+      inset: 0;
+      background-image: url('s.jpeg');
+      background-size: cover;
+      background-position: center;
+      z-index: 0;
+    }
+
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.15);
+      z-index: 1;
+    }
+
+    .message {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      color: #fff;
+      text-shadow: 0 2px 16px rgba(0,0,0,0.6);
+    }
+
+    .message h1 {
+      font-size: 3rem;
+      font-family: 'Georgia', serif;
+      letter-spacing: 2px;
+      animation: pulse 1.8s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.07); }
+    }
+
+    .hearts {
+      font-size: 2.5rem;
+      margin-top: 10px;
+      animation: float 2s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 10px 26px;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: 50px;
+      background: rgba(255,255,255,0.25);
+      color: #fff;
+      text-decoration: none;
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.4);
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .back-btn:hover {
+      background: rgba(255,255,255,0.4);
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="overlay"></div>
+  <div class="message">
+    <h1>Miss You 🥰</h1>
+    <div class="hearts">🥰 💜 🥰</div>
+    <a href="option.html" class="back-btn">← Go Back</a>
+  </div>
+</body>
+</html>

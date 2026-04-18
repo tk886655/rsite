@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Options</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #fff;
+    }
+
+    .bg {
+      position: fixed;
+      inset: 0;
+      background-image: url('2.webp');
+      background-size: cover;
+      background-position: center;
+      z-index: 0;
+    }
+
+    .btn-group {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn {
+      padding: 16px 32px;
+      font-size: 1.2rem;
+      font-weight: 700;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      text-decoration: none;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      transition: transform 0.2s, box-shadow 0.2s;
+      letter-spacing: 0.5px;
+    }
+
+    .btn:hover {
+      transform: scale(1.07);
+    }
+
+    .btn:active {
+      transform: scale(0.96);
+    }
+
+    .love-btn {
+      background: rgba(255, 100, 130, 0.75);
+      color: #fff;
+      box-shadow: 0 4px 24px rgba(255,80,120,0.45);
+    }
+
+    .love-btn:hover {
+      box-shadow: 0 6px 32px rgba(255,80,120,0.7);
+    }
+
+    .miss-btn {
+      background: rgba(160, 100, 220, 0.75);
+      color: #fff;
+      box-shadow: 0 4px 24px rgba(160,80,220,0.45);
+    }
+
+    .miss-btn:hover {
+      box-shadow: 0 6px 32px rgba(160,80,220,0.7);
+    }
+  </style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="btn-group">
+    <a href="love.html" class="btn love-btn">Love you 😘</a>
+    <a href="miss.html" class="btn miss-btn">Miss you 🥰</a>
+  </div>
+</body>
+</html>
